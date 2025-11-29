@@ -1,0 +1,19 @@
+﻿@model List<MultiLayerDemo.Domain.Entities.Customer>
+
+<h2>Customer List</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr><th>Id</th><th>Name</th><th>Email</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Name</td>
+                <td>@c.Email</td>
+            </tr>
+        }
+    </tbody>
+</table>
